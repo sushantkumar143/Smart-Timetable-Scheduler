@@ -1,0 +1,15 @@
+Section,Course,Faculty,Room,Slot
+CSE-A,Math,F1,R1,Tue-11AM
+CSE-A,Math,F1,R2,Tue-9AM
+CSE-A,Math,F1,R1,Mon-9AM
+CSE-A,Physics,F2,R1,Tue-11AM
+CSE-A,Physics,F2,R2,Mon-11AM
+CSE-A,Chemistry Lab,F3,R3,Mon-9AM
+CSE-A,Chemistry Lab,F3,R3,Mon-9AM
+CSE-B,Math,F1,R1,Tue-9AM
+CSE-B,Math,F1,R1,Tue-9AM
+CSE-B,Math,F1,R2,Tue-11AM
+CSE-B,Physics,F2,R1,Mon-11AM
+CSE-B,Physics,F2,R1,Mon-9AM
+CSE-B,Chemistry Lab,F3,R3,Mon-9AM
+CSE-B,Chemistry Lab,F3,R3,Mon-9AM

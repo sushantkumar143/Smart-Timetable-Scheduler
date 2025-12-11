@@ -1,0 +1,4 @@
+Course,Hours,IsLab,Faculty
+DBMS,4,0,"F01,F02"
+Machine Learning,4,0,F02
+Operating Systems Lab,2,1,F03

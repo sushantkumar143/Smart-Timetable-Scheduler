@@ -1,0 +1,4 @@
+FacultyID,Name,MaxLoad,QualifiedSubjects,PreferredSlots
+F01,Dr. A Sharma,12,"DBMS,AI,Python",Morning
+F02,Dr. R Mehta,10,"ML,Statistics",No Friday Evening
+F03,Dr. S Kiran,8,"OS,Networking",Afternoon
