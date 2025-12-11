@@ -20,11 +20,20 @@ st.write("Upload CSVs or use sample files → Generate timetable → Visualize &
 use_sample = st.sidebar.checkbox("Use sample CSVs", value=True)
 
 if use_sample:
-    faculty_df = pd.read_csv(r"D:\Machine Learning Projects\Time Table\sample_data\faculty.csv")
-    room_df = pd.read_csv(r"D:\Machine Learning Projects\Time Table\sample_data\rooms.csv")
-    course_df = pd.read_csv(r"D:\Machine Learning Projects\Time Table\sample_data\courses.csv")
-    section_df = pd.read_csv(r"D:\Machine Learning Projects\Time Table\sample_data\sections.csv")
-    slot_df = pd.read_csv(r"D:\Machine Learning Projects\Time Table\sample_data\timeslots.csv")
+    # Convert Google Drive shareable links to direct download links
+    faculty_url = "https://drive.google.com/uc?id=1VS0MHf9MVkfMW_3N3NYmO7LeveY8QHIJ"
+    room_url = "https://drive.google.com/uc?id=1EnKZGjY2AM2_UONJvHQ-hKQAWS9UVRd7"
+    course_url = "https://drive.google.com/uc?id=1Y3HWuuUhJlN8pJs3GtkVDnWoHOZKw02S"
+    section_url = "https://drive.google.com/uc?id=17kG2lP1lW_4ZlvlNUoycKAqUJCxObijr"
+    slot_url = "https://drive.google.com/uc?id=1kBV53HBvj9OK8d8eE-0sFnR-v99qTLVB"
+
+    # Read CSVs directly from Drive
+    faculty_df = pd.read_csv(faculty_url)
+    room_df = pd.read_csv(room_url)
+    course_df = pd.read_csv(course_url)
+    section_df = pd.read_csv(section_url)
+    slot_df = pd.read_csv(slot_url)
+
 
 else:
     st.sidebar.markdown("### Upload CSVs")
